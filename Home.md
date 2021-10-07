@@ -1,4 +1,4 @@
-# Situações para Verdadeiro e Falso
+# Decisões/Condições
 | D | Condição | Situação para True | Situação para False |
 | :---: | :---: | :---: | :---: |
 | 115 | text == null | text == null | text != null |
